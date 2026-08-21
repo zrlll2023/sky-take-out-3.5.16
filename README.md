@@ -39,9 +39,9 @@
 | JJWT | 0.9.1（单包） | 0.12.6 | 拆分为 `jjwt-api` / `jjwt-impl` / `jjwt-jackson` |
 | AspectJ | 1.9.4 | 1.9.24 | 版本升级 |
 | Lombok | 1.18.20 | 1.18.38 | 版本升级 |
+| PageHelper |  1.3.0 | 2.1.1 | 版本升级 |
 | 新增 | — | springdoc-openapi、swagger-annotations-jakarta | 支撑 Knife4j 4.x |
 | 新增 | — | Redis / Cache / WebSocket starter | 为后续业务模块预留 |
-| 移除 | PageHelper 1.3.0 | — | 分页逻辑改由 MyBatis 自行实现 |
 | 移除 | jaxb-api 2.3.1 | — | Spring Boot 3 已内置对应能力 |
 
 ### 代码与工程结构升级
@@ -60,11 +60,11 @@
 
 ```
 sky-take-out
-├── sky-common   # 公共模块：常量、枚举、异常、工具类、通用返回结果
-├── sky-pojo     # 数据模型：entity / dto / vo
-├── sky-server   # 业务服务：controller / service / mapper / config
-├── sql          # 数据库初始化脚本
-└── pom.xml      # 父工程，统一依赖与版本管理
+├── sky-common/   # 公共模块：常量、枚举、异常、工具类、通用返回结果
+├── sky-pojo/     # 数据模型：entity / dto / vo
+├── sky-server/   # 业务服务：controller / service / mapper / config
+├── sql/          # 数据库初始化脚本
+└── pom.xml       # 父工程，统一依赖与版本管理
 ```
 
 ## 快速开始
